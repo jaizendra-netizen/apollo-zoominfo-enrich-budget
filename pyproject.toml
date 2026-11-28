@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apollo-zoominfo-enrich-budget"
+version = "1.0.0"
+description = "Work out the credits, seats, dollars, API calls and time to enrich a list on Apollo or ZoomInfo GTM AI from the published pricing rules."
+readme = "README.md"
+authors = [{ name = "Jainendra Ojha" }]
+requires-python = ">=3.8"
+license = {text = "MIT"}
+
+[project.scripts]
+enrich-budget = "enrich_budget:main"
+
+[project.urls]
+Homepage = "https://www.onegtmlab.dev/tool-directory/compare/apollo-vs-zoominfo"
+Source = "https://github.com/jaizendra-netizen/apollo-zoominfo-enrich-budget"
+
+[tool.setuptools]
+py-modules = ["enrich_budget"]
