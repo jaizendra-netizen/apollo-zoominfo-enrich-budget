@@ -1,0 +1,10 @@
+{
+  "name": "apollo-zoominfo-enrich-budget",
+  "description": "Python CLI: credits, seats, dollars, API calls and time to enrich a list on Apollo or ZoomInfo GTM AI, from the published rules on the OneGTMLab comparison page.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
